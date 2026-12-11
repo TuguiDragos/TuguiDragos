@@ -15,11 +15,11 @@ I keep a public record of my path into quantum computing. It includes the ideas 
 Five entries from the notebook, refreshed daily:
 
 <!-- NOTES:START -->
-- [Quantum teleportation is not what the name promises](https://tuguidragos.com/quantum-teleportation-is-not-what-the-name-promises/)
-- [Six months of learning quantum in public](https://tuguidragos.com/six-months-of-learning-quantum-in-public/)
-- [Superdense coding: the mirror image of teleportation](https://tuguidragos.com/superdense-coding-the-mirror-image-of-teleportation/)
-- [Deutsch Jozsa: the hello world of quantum advantage](https://tuguidragos.com/deutsch-jozsa-the-hello-world-of-quantum-advantage/)
-- [No cloning: the theorem that shapes everything](https://tuguidragos.com/no-cloning-the-theorem-that-shapes-everything/)
+- [Qiskit Global Summer School 2026: 4 labs, 473 seconds of real quantum time, 1 badge](https://tuguidragos.com/qiskit-global-summer-school-2026-quantum-excellence-badge/)
+- [Grover's algorithm from scratch, and why only quadratic](https://tuguidragos.com/grovers-algorithm-from-scratch-and-why-only-quadratic/)
+- [The Quantum Fourier Transform, intuition first](https://tuguidragos.com/the-quantum-fourier-transform-intuition-first/)
+- [The honest state of quantum in 2026 (NISQ, no hype)](https://tuguidragos.com/the-honest-state-of-quantum-in-2026-nisq-no-hype/)
+- [What I would tell myself on day one of quantum](https://tuguidragos.com/what-i-would-tell-myself-on-day-one-of-quantum/)
 <!-- NOTES:END -->
 
 <br>
