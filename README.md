@@ -4,6 +4,7 @@
   <a href="https://www.instagram.com/tuguidragos/"><img alt="Instagram" height="30" src="https://img.shields.io/badge/Instagram-161826?style=flat&logo=instagram&logoColor=9184D9" /></a>
   <a href="https://n8n.io/creators/tuguidragos/"><img alt="n8n creator" height="30" src="https://img.shields.io/badge/n8n%20creator-161826?style=flat&logo=n8n&logoColor=9184D9" /></a>
   <a href="https://www.credly.com/users/tuguidragos"><img alt="Credly" height="30" src="https://img.shields.io/badge/Credly-161826?style=flat&logo=credly&logoColor=9184D9" /></a>
+  <a href="https://peel.tuguidragos.com"><img alt="Peel" height="30" src="https://img.shields.io/badge/Peel-161826?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzkxODREOSIgZD0iTTEwLjg1IDMuMDdBOSA5IDAgMSAwIDIwLjkzIDEzLjE1WiIvPjxwYXRoIGZpbGw9IiNEM0NDRjQiIHN0cm9rZT0iIzE2MTgyNiIgc3Ryb2tlLXdpZHRoPSIuOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTEwLjg1IDMuMDdRMTAuOTUgMTMuMDUgMjAuOTMgMTMuMTVaIi8%2BPC9zdmc%2BCg%3D%3D" /></a>
 </p>
 
 ---
