@@ -16,9 +16,9 @@ I keep a public record of my path into quantum computing. It includes the ideas 
 Five entries from the notebook, refreshed daily:
 
 <!-- NOTES:START -->
-- [What I would tell myself on day one of quantum](https://tuguidragos.com/what-i-would-tell-myself-on-day-one-of-quantum/)
-- [Qiskit Global Summer School 2026: 4 labs, 473 seconds of real quantum time, 1 badge](https://tuguidragos.com/qiskit-global-summer-school-2026-quantum-excellence-badge/)
-- [The Quantum Fourier Transform, intuition first](https://tuguidragos.com/the-quantum-fourier-transform-intuition-first/)
+- [The honest state of quantum in 2026 (NISQ, no hype)](https://tuguidragos.com/the-honest-state-of-quantum-in-2026-nisq-no-hype/)
+- [Why your qubits forget: decoherence in plain words](https://tuguidragos.com/why-your-qubits-forget-decoherence-in-plain-words/)
+- [Every free resource I used to learn quantum from zero](https://tuguidragos.com/every-free-resource-i-used-to-learn-quantum-from-zero/)
 - [Six months of learning quantum in public](https://tuguidragos.com/six-months-of-learning-quantum-in-public/)
 - [Superdense coding: the mirror image of teleportation](https://tuguidragos.com/superdense-coding-the-mirror-image-of-teleportation/)
 <!-- NOTES:END -->
