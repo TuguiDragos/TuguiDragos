@@ -22,46 +22,21 @@ jobs:
           cat > /tmp/rotate.mjs <<'JS'
           import { readFileSync, writeFileSync } from "node:fs";
 
-          const FEED = "https://tuguidragos.com/rss/";
-          const decode = (s) => s
-            .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
-            .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
-            .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'");
+          const LIST = "https://tuguidragos.com/llms.txt";
 
-          const parse = (xml) => [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => {
-            const grab = (tag) => {
-              const re = new RegExp(`<${tag}>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?</${tag}>`);
-              return (m[1].match(re) || [])[1] || "";
-            };
-            return { title: decode(grab("title").trim()), link: grab("link").trim() };
-          }).filter((i) => i.title && i.link);
-
-          // Ghost pagineaza RSS-ul la 15 articole: urmarim paginile pana se termina
           const items = [];
-          const links = new Set();
-          for (let page = 1; page <= 30; page++) {
-            const url = page === 1 ? FEED : `${FEED}${page}/`;
-            let res;
-            try {
-              res = await fetch(url);
-            } catch {
-              break;
+          try {
+            const res = await fetch(LIST);
+            if (res.ok) {
+              const posts = (await res.text()).split(/^## /m).find((part) => part.startsWith("Posts")) || "";
+              for (const [, title, link] of posts.matchAll(/^- \[(.+?)\]\((https:\/\/tuguidragos\.com\/[^)\s]+)\)/gm)) {
+                items.push({ title, link });
+              }
             }
-            if (!res.ok) break;
-            const batch = parse(await res.text());
-            if (batch.length === 0) break;
-            let added = 0;
-            for (const it of batch) {
-              if (links.has(it.link)) continue;
-              links.add(it.link);
-              items.push(it);
-              added++;
-            }
-            if (added === 0) break;
-          }
+          } catch {}
 
           if (items.length === 0) {
-            console.log("Feed returned no items — leaving README untouched.");
+            console.log("No posts found — leaving README untouched.");
             process.exit(0);
           }
 
