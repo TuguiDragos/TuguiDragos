@@ -16,11 +16,11 @@ I keep a public record of my path into quantum computing. It includes the ideas 
 Five entries from the notebook, refreshed daily:
 
 <!-- NOTES:START -->
-- [I just earned my first IBM Quantum badge and I am not going back](https://tuguidragos.com/i-earned-my-first-ibm-quantum-badge/)
-- [Quantum teleportation is not what the name promises](https://tuguidragos.com/quantum-teleportation-is-not-what-the-name-promises/)
-- [Measurement is not magic: the Born rule by hand](https://tuguidragos.com/measurement-is-not-magic-the-born-rule-by-hand/)
-- [I wanted a place to practise Qiskit, so I built one](https://tuguidragos.com/i-built-a-place-to-practise-qiskit/)
-- [Phase kickback: the trick behind quantum algorithms](https://tuguidragos.com/phase-kickback-the-trick-behind-quantum-algorithms/)
+- [Running a quantum job like an automation pipeline](https://tuguidragos.com/running-a-quantum-job-like-an-automation-pipeline/)
+- [Every free resource I used to learn quantum from zero](https://tuguidragos.com/every-free-resource-i-used-to-learn-quantum-from-zero/)
+- [I made 58 themes for myself, then measured every colour in them](https://tuguidragos.com/58-vs-code-themes-measured/)
+- [I dragged 3 Mac apps to the Trash and weighed what stayed](https://tuguidragos.com/what-mac-apps-leave-behind/)
+- [6 defects in a verified n8n node for IBM Quantum](https://tuguidragos.com/six-defects-verified-n8n-node-ibm-quantum/)
 <!-- NOTES:END -->
 
 <br>
